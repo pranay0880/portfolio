@@ -9,7 +9,9 @@
     "lint": "eslint",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "knowledge:upload": "node scripts/upload-knowledge.mjs",
+    "questions:list": "node scripts/list-questions.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.4.0",

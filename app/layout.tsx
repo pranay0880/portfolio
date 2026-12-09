@@ -8,6 +8,7 @@ import { Footer } from "@/components/layout/Footer";
 import { IntroAnimation } from "@/components/IntroAnimation";
 import { CustomCursor } from "@/components/CustomCursor";
 import { LostZoro } from "@/components/cursor/LostZoro";
+import { AskAssistant } from "@/components/chat/AskAssistant";
 import { profile, siteMeta } from "@/lib/content";
 
 const geistSans = Geist({
@@ -76,6 +77,7 @@ export default function RootLayout({
             <Navbar />
             <main className="flex-1">{children}</main>
             <Footer />
+            <AskAssistant />
           </IntroProvider>
         </ThemeProvider>
       </body>
