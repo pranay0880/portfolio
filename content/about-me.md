@@ -13,6 +13,16 @@
 - Background: civil engineering; postgraduate from NIT Warangal; self-taught web developer
 - Interests: anime and code; always learning
 
+## Anime and the site's easter eggs
+
+- Hobby: watching anime
+- Favourite character: Zoro, for his Loyality, discipline, fearless, sacrifice, loyalty and straightforwardness, quiet and protective
+- The site's anime touches are his way of mixing that hobby with code
+- Vegapunk (the chat assistant): named after Dr. Vegapunk, the genius scientist in One Piece known for his extraordinary intelligence; a smart assistant felt like the right fit for the name
+- Lost Zoro: a Zoro sprite wanders around the page, keeps getting lost, looks around confused and naps; a nod to Zoro's famously bad sense of direction in One Piece
+- Navbar chase: Garp chases Luffy across the navigation bar, as he does in One Piece
+- Contact section: Luffy spots a piece of meat and dives for it, a nod to his love of food
+
 ## Career
 
 - 2023: taught himself web development (JavaScript, React, Python, HTML & CSS)
